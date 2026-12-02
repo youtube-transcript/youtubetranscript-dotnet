@@ -11,7 +11,7 @@
     <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 
-    <PackageId>YouTubeTranscriptNet</PackageId>
+    <PackageId>youtubetranscript-net</PackageId>
     <Version>0.1.0</Version>
     <Authors>YouTubeTranscript.net</Authors>
     <Description>Official .NET client for the YouTubeTranscript.net API: YouTube transcripts with timestamps, library, batches and credits.</Description>

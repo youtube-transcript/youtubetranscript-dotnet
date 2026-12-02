@@ -1,4 +1,4 @@
-# YouTubeTranscriptNet
+# youtubetranscript-net (.NET)
 
 The official .NET client for the [YouTubeTranscript.net](https://youtubetranscript.net) API: YouTube transcripts with timestamps, your transcript library, batches and credits.
 
@@ -9,7 +9,7 @@ The official .NET client for the [YouTubeTranscript.net](https://youtubetranscri
 ## Install
 
 ```bash
-dotnet add package YouTubeTranscriptNet
+dotnet add package youtubetranscript-net
 ```
 
 Create an API key at <https://youtubetranscript.net/account/api-keys>. API calls spend the same credits as the website.
