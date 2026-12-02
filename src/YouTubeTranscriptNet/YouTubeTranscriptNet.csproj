@@ -12,11 +12,11 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
 
     <PackageId>youtubetranscript-net</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>YouTubeTranscript.net</Authors>
     <Description>Official .NET client for the YouTubeTranscript.net API: YouTube transcripts with timestamps, library, batches and credits.</Description>
     <PackageTags>youtube;transcript;captions;subtitles;api;sdk</PackageTags>
-    <PackageProjectUrl>https://youtubetranscript.net/docs/api</PackageProjectUrl>
+    <PackageProjectUrl>https://youtubetranscript.net/api</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/youtube-transcript/youtubetranscript-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

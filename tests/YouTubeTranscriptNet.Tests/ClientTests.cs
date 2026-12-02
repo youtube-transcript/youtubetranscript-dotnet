@@ -20,7 +20,7 @@ public class ClientTests
         Assert.Equal(HttpMethod.Get, request.Method);
         Assert.Equal("https://api.test/v1/usage", request.Uri.ToString());
         Assert.Equal("Bearer ytt_test_key", request.Header("Authorization"));
-        Assert.Equal("youtubetranscript-net-csharp/0.1.0", request.Header("User-Agent"));
+        Assert.Equal("youtubetranscript-net-csharp/0.1.1", request.Header("User-Agent"));
         Assert.Equal("application/json", request.Header("Accept"));
         Assert.Null(request.Header("Content-Type"));
     }

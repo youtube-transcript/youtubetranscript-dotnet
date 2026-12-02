@@ -68,7 +68,7 @@ services.AddHttpClient<YouTubeTranscriptClient>();   // or:
 var client = new YouTubeTranscriptClient(options, httpClientFromFactory);
 ```
 
-Every request carries `Authorization: Bearer <key>`, `User-Agent: youtubetranscript-net-csharp/0.1.0` and `Accept: application/json`.
+Every request carries `Authorization: Bearer <key>`, `User-Agent: youtubetranscript-net-csharp/0.1.1` and `Accept: application/json`.
 
 ## Methods
 

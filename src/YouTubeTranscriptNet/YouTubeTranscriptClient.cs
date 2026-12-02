@@ -10,7 +10,7 @@ namespace YouTubeTranscriptNet;
 /// </summary>
 public sealed class YouTubeTranscriptClient : IDisposable
 {
-    public const string Version = "0.1.0";
+    public const string Version = "0.1.1";
     public const string DefaultBaseUrl = "https://api.youtubetranscript.net";
 
     private static readonly TimeSpan MaxRetryAfter = TimeSpan.FromSeconds(60);
