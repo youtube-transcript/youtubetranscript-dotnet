@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/YouTubeTranscriptNet/YouTubeTranscriptNet.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/YouTubeTranscriptNet.Tests/YouTubeTranscriptNet.Tests.csproj" />
+  </Folder>
+  <Folder Name="/examples/">
+    <Project Path="examples/E2E/E2E.csproj" />
+  </Folder>
+</Solution>

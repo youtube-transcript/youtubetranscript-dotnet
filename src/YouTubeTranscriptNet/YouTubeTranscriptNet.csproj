@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>YouTubeTranscriptNet</RootNamespace>
+    <AssemblyName>YouTubeTranscriptNet</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <PackageId>YouTubeTranscriptNet</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>YouTubeTranscript.net</Authors>
+    <Description>Official .NET client for the YouTubeTranscript.net API: YouTube transcripts with timestamps, library, batches and credits.</Description>
+    <PackageTags>youtube;transcript;captions;subtitles;api;sdk</PackageTags>
+    <PackageProjectUrl>https://youtubetranscript.net/docs/api</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/youtube-transcript/youtubetranscript-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="YouTubeTranscriptNet.Tests" />
+  </ItemGroup>
+
+</Project>
