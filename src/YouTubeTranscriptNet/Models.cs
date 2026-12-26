@@ -174,7 +174,7 @@ public sealed class FreeCredits
 
 public sealed class CreditsInfo
 {
-    /// <summary>Credits from packs you bought.</summary>
+    /// <summary>Credits from your subscription and packs.</summary>
     public int Balance { get; init; }
 
     public FreeCredits FreeToday { get; init; } = new();
