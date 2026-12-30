@@ -12,7 +12,7 @@ The official .NET client for the [YouTubeTranscript.net](https://youtubetranscri
 dotnet add package youtubetranscript-net
 ```
 
-Create an API key at <https://youtubetranscript.net/account/api-keys>. API calls spend the same credits as the website.
+Create an API key at <https://youtubetranscript.net/account/api-keys>. API calls spend the same credits as the website. Creating a key needs a [subscription or a credit pack](https://youtubetranscript.net/pricing).
 
 ## Quick start
 
